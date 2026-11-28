@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-labelledby="title desc">
+  <title id="title">Agile SDLC model</title>
+  <desc id="desc">An iterative cycle of planning, design, development, testing, review and deployment, repeated in short iterations as requirements change.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="330" fill="#f8fafc"/>
+  <text x="450" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Agile Model — short, repeating iterations</text>
+  <text x="450" y="58" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Each iteration delivers a working increment; requirements can change between iterations.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle">
+    <rect x="40" y="120" width="140" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="110" y="146" fill="#0f172a" font-weight="600">Plan</text>
+    <text x="110" y="166" fill="#475569" font-size="12">prioritize backlog</text>
+
+    <rect x="230" y="120" width="140" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="300" y="146" fill="#0f172a" font-weight="600">Design</text>
+    <text x="300" y="166" fill="#475569" font-size="12">just enough</text>
+
+    <rect x="420" y="120" width="140" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="490" y="146" fill="#0f172a" font-weight="600">Develop</text>
+    <text x="490" y="166" fill="#475569" font-size="12">build increment</text>
+
+    <rect x="610" y="120" width="140" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="680" y="146" fill="#0f172a" font-weight="600">Test</text>
+    <text x="680" y="166" fill="#475569" font-size="12">continuous checks</text>
+
+    <rect x="420" y="235" width="140" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="490" y="260" fill="#0f172a" font-weight="600">Review &amp; Deploy</text>
+    <text x="490" y="279" fill="#475569" font-size="12">feedback → backlog</text>
+  </g>
+
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 180 153 L 226 153"/>
+    <path d="M 370 153 L 416 153"/>
+    <path d="M 560 153 L 606 153"/>
+    <path d="M 680 186 C 680 220 600 265 566 265"/>
+    <path d="M 420 265 C 250 265 110 220 110 190"/>
+  </g>
+
+  <text x="450" y="318" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Repeat until the product is done — every loop can re-plan based on feedback.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Waterfall SDLC model</title>
+  <desc id="desc">Sequential phases: requirements, design, implementation, testing, deployment and maintenance. Each phase finishes before the next begins.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="260" fill="#f8fafc"/>
+  <text x="450" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Waterfall Model — one phase at a time</text>
+  <text x="450" y="58" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Best when requirements are clear and unlikely to change.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle">
+    <rect x="25" y="105" width="125" height="62" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="87" y="142" fill="#0f172a" font-weight="600">Requirements</text>
+
+    <rect x="170" y="105" width="125" height="62" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="232" y="142" fill="#0f172a" font-weight="600">Design</text>
+
+    <rect x="315" y="105" width="125" height="62" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="377" y="142" fill="#0f172a" font-weight="600">Implementation</text>
+
+    <rect x="460" y="105" width="125" height="62" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="522" y="142" fill="#0f172a" font-weight="600">Testing</text>
+
+    <rect x="605" y="105" width="125" height="62" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="667" y="142" fill="#0f172a" font-weight="600">Deployment</text>
+
+    <rect x="750" y="105" width="125" height="62" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="812" y="142" fill="#0f172a" font-weight="600">Maintenance</text>
+  </g>
+
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 150 136 L 166 136"/>
+    <path d="M 295 136 L 311 136"/>
+    <path d="M 440 136 L 456 136"/>
+    <path d="M 585 136 L 601 136"/>
+    <path d="M 730 136 L 746 136"/>
+  </g>
+
+  <text x="450" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Progress flows one way: a phase is completed before the next one starts.</text>
+  <text x="450" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#b91c1c">Changing requirements late in the cycle are costly.</text>
+</svg>
