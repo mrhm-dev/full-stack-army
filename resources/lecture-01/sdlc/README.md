@@ -6,4 +6,4 @@
 
 ### Agile Model (Use when requirements change frequently)
 
-![Agile](https://static.javatpoint.com/tutorial/software-engineering/images/software-engineering-agile-model.png)
+![Agile model](./agile-model.svg)
